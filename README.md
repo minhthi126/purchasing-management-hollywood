@@ -9,7 +9,12 @@ Dự án bao quát quy trình nghiệp vụ từ tiếp nhận đơn hàng khác
 
 Hệ thống hướng đến tập trung hóa dữ liệu, chuẩn hóa quy trình xử lý, tăng cường khả năng kiểm soát nghiệp vụ và hỗ trợ sự phối hợp giữa các bộ phận trong doanh nghiệp.
 
-**Tài liệu dự án:** [Phân tích nghiệp vụ](docs/business-analysis.md) · [Mô hình thiết kế hệ thống](docs/diagrams/) · [Hình ảnh phần mềm](docs/screenshots/README.md)
+## Tài liệu dự án
+
+- [Báo cáo phân tích, thiết kế và xây dựng hệ thống (PDF)](docs/purchasing-management-case-study.pdf)
+- [Tài liệu phân tích nghiệp vụ (Business Analysis)](docs/business-analysis.md)
+- [Sơ đồ phân tích và thiết kế hệ thống](docs/diagrams/)
+- [Giao diện và chức năng hệ thống](docs/screenshots/README.md)
 
 ## 2. Phạm vi thực hiện
 
