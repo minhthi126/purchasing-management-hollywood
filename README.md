@@ -28,24 +28,40 @@ Hệ thống hướng đến tập trung hóa dữ liệu, chuẩn hóa quy trì
 ### Quy trình mua hàng tổng thể (Procure-to-Pay)
 
 ```mermaid
-%%{init: {"flowchart": {"curve": "stepBefore"}}}%%
+---
+config:
+  flowchart:
+    curve: stepBefore
+---
 flowchart TD
-    A["Đơn hàng khách hàng và BOM"] --> B["Xác định nhu cầu mua hàng"]
-    B --> C["Nhà cung cấp, xác nhận mẫu, báo giá và hợp đồng"]
-    C --> D["Lập đơn đặt mua - Purchase Order"]
-    D --> E{"Phê duyệt cấp 1 - Trưởng phòng thu mua"}
-    E -->|Đồng ý| F{"Phê duyệt cấp 2 - Giám đốc"}
-    E -->|Từ chối| D
-    F -->|Đồng ý| G["Gửi đơn đặt mua và theo dõi giao hàng"]
-    F -->|Từ chối| D
-    G --> H{"Kiểm tra chất lượng - QC"}
-    H -->|Hàng đạt| I["Nhập kho hàng mua - Goods Receipt"]
-    H -->|Hàng không đạt| J["Trả hàng và giao bù"]
-    J --> H
-    I --> K["Đối chiếu và chốt công nợ"]
-    K --> L["Ghi nhận hóa đơn và thanh toán"]
-```
+    A["Đơn hàng khách hàng và định mức BOM"]
+    B["Xác định nhu cầu mua nguyên vật liệu"]
+    C["Lựa chọn nhà cung cấp, xác nhận mẫu, báo giá và hợp đồng"]
+    D["Lập đơn đặt mua - Purchase Order"]
+    E{"Phê duyệt cấp 1 - Trưởng phòng thu mua"}
+    F{"Phê duyệt cấp 2 - Giám đốc"}
+    G["Gửi đơn đặt mua và theo dõi giao hàng"]
+    H{"Kiểm tra chất lượng - QC"}
+    I["Nhập kho hàng mua - Goods Receipt"]
+    J["Trả hàng và giao bù"]
+    K["Đối chiếu và chốt công nợ"]
+    L["Ghi nhận hóa đơn và thanh toán"]
 
+    A --> B
+    B --> C
+    C --> D
+    D -->|Trình phê duyệt| E
+    E -->|Đồng ý| F
+    E -->|Từ chối| D
+    F -->|Đồng ý| G
+    F -->|Từ chối| D
+    G --> H
+    H -->|Hàng đạt| I
+    H -->|Hàng không đạt| J
+    J -->|Kiểm tra lại hàng bù| H
+    I --> K
+    K --> L
+```
 ### Vai trò và trách nhiệm
 
 | Vai trò | Trách nhiệm nghiệp vụ |
