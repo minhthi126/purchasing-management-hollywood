@@ -1,6 +1,5 @@
 # Hệ thống quản lý mua hàng – Holly Wood Furniture
 
-**Purchasing Management System | Khóa luận tốt nghiệp 2026**
 
 ## 1. Tổng quan dự án
 
