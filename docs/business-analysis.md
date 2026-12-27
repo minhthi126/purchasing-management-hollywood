@@ -1,6 +1,6 @@
-# Tóm tắt phân tích nghiệp vụ và thiết kế hệ thống
+# Phân tích nghiệp vụ và thiết kế hệ thống quản lý mua hàng
 
-Tài liệu tóm tắt từ Chương 1, 3, 4 và 5 của báo cáo khóa luận, đối chiếu với mã nguồn cùng script SQL. Nội dung tập trung vào năng lực phân tích và thiết kế, không đưa chứng từ hoặc bản sao báo cáo nộp trường.
+Tài liệu trình bày phạm vi nghiệp vụ, yêu cầu hệ thống, vai trò của các bộ phận tham gia, quy tắc nghiệp vụ và các mô hình phân tích, thiết kế hệ thống quản lý mua hàng tại doanh nghiệp sản xuất nội thất.
 
 ## Phạm vi
 
