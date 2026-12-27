@@ -27,3 +27,6 @@ TAI_KHOAN_DANG_NHAP.txt
 *.zip
 *.docx
 *.pdf
+
+# Portfolio documentation
+!/docs/purchasing-management-case-study.pdf
