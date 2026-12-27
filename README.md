@@ -28,6 +28,11 @@ Hệ thống hướng đến tập trung hóa dữ liệu, chuẩn hóa quy trì
 ### Quy trình mua hàng tổng thể (Procure-to-Pay)
 
 ```mermaid
+---
+config:
+  flowchart:
+    curve: step
+---
 flowchart TD
     A["Đơn hàng khách hàng và BOM"] --> B["Xác định nhu cầu mua hàng"]
     B --> C["Nhà cung cấp, xác nhận mẫu, báo giá và hợp đồng"]
