@@ -1,0 +1,1 @@
+﻿using QuanLyMuaHangHollyWoodFurniture.Forms; namespace QuanLyMuaHangHollyWoodFurniture.Forms.Transactions{public partial class FrmChiTietDonDatMua:BaseListForm{public FrmChiTietDonDatMua(){InitializeComponent();Configure("CHITIETDONDATMUA","Chi tiết đơn đặt mua");}}}

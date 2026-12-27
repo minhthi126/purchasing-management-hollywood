@@ -1,0 +1,29 @@
+# Visual Studio / build artifacts
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.cache
+*.pdb
+*.exe
+*.dll
+*.log
+TestResults/
+
+# Local secrets and private database files
+.env
+.env.*
+*.local.config
+*.local.sql
+*.bak
+*.mdf
+*.ldf
+TAI_KHOAN_DANG_NHAP.txt
+**/TAI_KHOAN_DANG_NHAP.txt
+
+# Original academic submissions and archives
+*.rar
+*.zip
+*.docx
+*.pdf
